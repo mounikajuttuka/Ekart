@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Spring Boot Shopping Cart Web App
 
 ## About
@@ -165,3 +166,7 @@ jdbc:h2:mem:shopping_cart_db
 
 In `/src/main/resources/application.properties` file it is possible to change both
 web interface url path, as well as the datasource url.
+=======
+# Ekart
+E-commerce application with DevOps deployment.
+>>>>>>> 79f4779a2453f7311077afb64897874f692e1485
